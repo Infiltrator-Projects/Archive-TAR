@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-archive-tar version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Archives'
-readonly target="$directory/sample-archive-tar.so"
+readonly target="$directory/archive-tar.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/archive-tar-$version-native-installer.run"
 work=$(mktemp -d)
